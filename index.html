@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barber Shop Pablo · Calama 617, Cochabamba</title>
+  <meta name="description" content="Barber Shop Pablo, barbería en Calama 617, Cochabamba. De lunes a sábado de 9:30 a 22:00. Domingo cerrado. Teléfono 77404572.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Barber Shop Pablo">
+  <meta property="og:description" content="Barbería en Calama 617, Cochabamba. Lunes a sábado de 9:30 a 22:00. Teléfono 77404572.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_BO">
+  <meta property="og:image" content="https://ismadavidaa.github.io/barber-shop-pablo/assets/letrero.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;600;700&family=Lora:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Barber Shop Pablo",
+    "image": "https://ismadavidaa.github.io/barber-shop-pablo/assets/letrero.jpg",
+    "telephone": "+59177404572",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calama 617",
+      "addressLocality": "Cochabamba",
+      "addressCountry": "BO"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -17.3955452,
+      "longitude": -66.152075
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "09:30",
+        "closes": "22:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.5",
+      "reviewCount": "84"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#inicio">
+      <span>Barber shop</span>
+      Pablo
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu">
+      <a href="#local">El letrero</a>
+      <a href="#horario">Horario</a>
+      <a href="#donde">Dónde</a>
+      <a class="btn" href="tel:+59177404572">Llamar</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="copy">
+        <p class="kicker">Barbería · Calama 617</p>
+        <h1>Pasa a cortarte. El domingo no abre.</h1>
+        <p class="lead">Barber Shop Pablo está en Calama 617, Cochabamba. El letrero está en la pared. Para saber si hay lugar, llama al 77404572.</p>
+        <p class="status" data-status>Consultando el horario…</p>
+        <p class="facts"><span>4,5</span> · 84 reseñas · Barbería</p>
+        <a class="btn" href="tel:+59177404572">Llamar al 77404572</a>
+      </div>
+      <figure class="sign" id="local">
+        <img src="assets/letrero.jpg" alt="Letrero de Barber Shop Pablo en la pared, con silla roja, tijeras y poste de barbero.">
+        <figcaption>El letrero de la barbería, en la ficha pública de Google.</figcaption>
+      </figure>
+    </section>
+
+    <section class="board" id="horario">
+      <div class="board-head">
+        <h2>Horario</h2>
+        <p>Un solo turno. Sin corte al mediodía.</p>
+      </div>
+      <ol>
+        <li data-days="1,2,3,4,5,6">
+          <span>Lunes a sábado</span>
+          <strong>9:30 – 22:00</strong>
+        </li>
+        <li data-day="0">
+          <span>Domingo</span>
+          <strong>Cerrado</strong>
+        </li>
+      </ol>
+    </section>
+
+    <section class="note">
+      <h2>Qué publica la ficha</h2>
+      <ul>
+        <li>
+          <span>01</span>
+          <p>Es una barbería. La ficha de Google no publica lista de cortes ni precios.</p>
+        </li>
+        <li>
+          <span>02</span>
+          <p>El teléfono de la ficha es el 77404572. No hay WhatsApp publicado.</p>
+        </li>
+        <li>
+          <span>03</span>
+          <p>De lunes a sábado cierra a las 22:00. El domingo no abre.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="where" id="donde">
+      <div>
+        <h2>Calama 617</h2>
+        <p>Cochabamba. El pin de Google está en esa dirección.</p>
+        <p class="phone"><a href="tel:+59177404572">77404572</a></p>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=-17.3955452,-66.152075">Cómo llegar</a>
+      </div>
+      <iframe title="Mapa de Barber Shop Pablo" src="https://maps.google.com/maps?q=-17.3955452,-66.152075&amp;z=17&amp;output=embed" loading="lazy"></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>Barber Shop Pablo · Calama 617, Cochabamba</p>
+    <p>La foto del letrero es de la ficha pública de Google.</p>
+  </footer>
+
+  <a class="call-float" href="tel:+59177404572">Llamar</a>
+  <script src="script.js"></script>
+</body>
+</html>
